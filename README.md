@@ -151,15 +151,3 @@ The output JSON contains:
 
 Accuracy and ECE are stored as fractions in `[0, 1]`; the console displays them as percentages. NLL and Brier scores are stored in their original scales.
 
-## Notes on reproducibility
-
-- The same train/validation/test split must be used for a given seed.
-- The human posterior matrix is estimated only from the training split.
-- The AI probabilities and feature representations must be generated before running this script and remain fixed throughout both training stages.
-- Validation data are used only for checkpoint and hyperparameter selection.
-- Test data are evaluated only after training each configuration.
-- Exact GPU results may vary slightly across PyTorch and CUDA versions despite deterministic random-state settings.
-
-## Data availability in this archive
-
-The experimental datasets and derived AI feature files are intentionally omitted to comply with the 50 MB code-supplement limit. This archive is therefore code-only. Reviewers can inspect the full method implementation and run the synthetic smoke test without downloading any external material.
