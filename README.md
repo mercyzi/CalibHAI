@@ -7,7 +7,6 @@ This anonymous supplement provides a compact implementation of **CalibHAI**, inc
 - `calibhai.py`: complete training and evaluation code.
 - `README.md`: setup, data format, and execution instructions.
 
-No datasets, pretrained models, or extracted feature files are included. These files exceed the 50 MB supplement limit and may also be subject to their original distribution licenses. No external code or data repository is linked from this supplement.
 
 ## Requirements
 
