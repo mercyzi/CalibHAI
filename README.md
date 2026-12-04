@@ -1,6 +1,6 @@
-# Code and Data Supplement
+# Code 
 
-This anonymous supplement provides a compact implementation of **CalibHAI**, including uncertainty-enhanced human-AI aggregation, adaptive calibration, two-stage training, hyperparameter selection, and evaluation.
+
 
 ## Included files
 
